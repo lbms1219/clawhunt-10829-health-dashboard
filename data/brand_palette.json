@@ -1,0 +1,9 @@
+{
+  "brand": "云步",
+  "theme": "健康管理 App 健康指标看板",
+  "colors": {"primary":"#1F6F5C","primarySoft":"#DCEFE8","accent":"#E8A33D","positive":"#2E9B6B","neutral":"#8B93A1","negative":"#D9534F","bg":"#F5F8F6","card":"#FFFFFF","ink":"#1F2A2A","inkSoft":"#5B6B68","border":"#E1E8E5"},
+  "typography": {"fontFamily":"system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif","h1":22,"h2":15,"body":13,"caption":12},
+  "radius": 14, "radiusSmall": 8, "spacing": 16,
+  "breakpoints": {"desktop":1280,"tablet":768,"mobile":375},
+  "targets": {"steps":8000,"sleep_hours":7.0,"resting_hr":70,"water_ml":1500}
+}

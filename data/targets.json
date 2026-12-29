@@ -1,0 +1,26 @@
+{
+ "steps": {
+  "target": 8000,
+  "unit": "步",
+  "label": "每日步数",
+  "op": ">="
+ },
+ "sleep_hours": {
+  "target": 7.0,
+  "unit": "小时",
+  "label": "睡眠时长",
+  "op": ">="
+ },
+ "resting_hr": {
+  "target": 70,
+  "unit": "bpm",
+  "label": "静息心率",
+  "op": "<="
+ },
+ "water_ml": {
+  "target": 1500,
+  "unit": "ml",
+  "label": "饮水量",
+  "op": ">="
+ }
+}

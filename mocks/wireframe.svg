@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800" font-family="sans-serif">
+  <rect width="1280" height="800" fill="#f5f8f6"/>
+  <rect x="0" y="0" width="1280" height="64" fill="#dcfee8" stroke="#1f6f5c"/>
+  <text x="24" y="40" font-size="22" fill="#1f2a2a">Header · 云步 · 健康指标数据看板</text>
+  <g fill="#fff" stroke="#1f2a2a"><rect x="24" y="84" width="292" height="90" rx="10"/><rect x="324" y="84" width="292" height="90" rx="10"/><rect x="624" y="84" width="292" height="90" rx="10"/><rect x="924" y="84" width="308" height="90" rx="10"/></g>
+  <rect x="24" y="196" width="1232" height="54" rx="10" fill="#fff" stroke="#1f2a2a"/>
+  <text x="40" y="228" font-size="13" fill="#5b6b68">Filter bar · 日期 / 用户 / 达标 / 重置 / 导出 CSV</text>
+  <rect x="24" y="266" width="1232" height="254" rx="10" fill="#fff" stroke="#1f2a2a"/>
+  <text x="40" y="292" font-size="15">Chart 1 · 指标趋势（步数/睡眠/心率/体重/饮水）</text>
+  <rect x="24" y="536" width="400" height="244" rx="10" fill="#fff" stroke="#1f2a2a"/>
+  <text x="40" y="562" font-size="15">Chart 2 · 步数 × 睡眠 散点</text>
+  <rect x="440" y="536" width="400" height="244" rx="10" fill="#fff" stroke="#1f2a2a"/>
+  <text x="456" y="562" font-size="15">Chart 3 · 睡眠分布 / 异常预警</text>
+  <rect x="856" y="536" width="400" height="244" rx="10" fill="#fff" stroke="#1f2a2a"/>
+  <text x="872" y="562" font-size="15">Chart 4 · 周均步数 / 用户 Top 8</text>
+</svg>
